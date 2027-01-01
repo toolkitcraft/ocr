@@ -5,6 +5,5 @@ PYTHON = ../.venv/bin/python
 run:
 	$(PYTHON) main.py
 
-# Delete only the results of this step, never the labels
 clean:
 	rm -f ../data/baseline_results.csv

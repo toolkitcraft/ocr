@@ -1,6 +1,6 @@
 
 # the step2: read every crop wtih the ready-made OCR model, before anything fine-tuning
-# define based on model-ai cct_s_v2_global.onnx; can colltect from fast-ocr-plate
+# define based on model-ai cct_s_v2_global.onnx; can collection from fast-ocr-plate
 
 import csv
 from pathlib import Path
